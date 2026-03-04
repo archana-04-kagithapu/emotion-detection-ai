@@ -1,0 +1,15 @@
+streamlit
+opencv-python
+mediapipe
+librosa
+torch
+transformers
+deepface
+SpeechRecognition
+passlib
+bcrypt
+plotly
+pandas
+numpy
+tf-keras
+ffmpeg-python
